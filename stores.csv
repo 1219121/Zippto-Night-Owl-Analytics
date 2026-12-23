@@ -1,29 +1,3 @@
-store_id,city,night_enabled
-SBEN00,Bengaluru,True
-SBEN01,Bengaluru,True
-SBEN02,Bengaluru,True
-SBEN03,Bengaluru,True
-SBEN04,Bengaluru,False
-SBEN05,Bengaluru,False
-SBEN06,Bengaluru,False
-SMUM00,Mumbai,True
-SMUM01,Mumbai,True
-SMUM02,Mumbai,True
-SMUM03,Mumbai,True
-SMUM04,Mumbai,False
-SMUM05,Mumbai,False
-SMUM06,Mumbai,False
-SGUR00,Gurugram,True
-SGUR01,Gurugram,True
-SGUR02,Gurugram,True
-SGUR03,Gurugram,True
-SGUR04,Gurugram,False
-SGUR05,Gurugram,False
-SGUR06,Gurugram,False
-SHYD00,Hyderabad,True
-SHYD01,Hyderabad,True
-SHYD02,Hyderabad,True
-SHYD03,Hyderabad,True
-SHYD04,Hyderabad,False
-SHYD05,Hyderabad,False
-SHYD06,Hyderabad,False
+version https://git-lfs.github.com/spec/v1
+oid sha256:1cb786716e2d85a68eefa7f1b2af90df827f821b33f6dbe6423703759534adfc
+size 628
